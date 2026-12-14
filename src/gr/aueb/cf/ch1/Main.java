@@ -12,4 +12,8 @@ public class Main {
     public static void sayHello(String message) {
         System.out.println(message);
     }
+
+    public static int sub(int a, int b) {
+        return a - b;
+    }
 }
